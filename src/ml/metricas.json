@@ -1,0 +1,26 @@
+{
+  "regressao": {
+    "r2": 0.7984,
+    "mae": 0.4032,
+    "cv_r2": 0.834
+  },
+  "classificacao": {
+    "accuracy": 0.9312,
+    "cv_acc": 0.96
+  },
+  "n_amostras": 800,
+  "features": [
+    "NDVI",
+    "LST_C",
+    "Precipitacao_mm",
+    "Umidade_Ar_pct",
+    "Radiacao_MJ",
+    "Regiao_enc",
+    "Cultura_enc"
+  ],
+  "classes_risco": [
+    "Alto",
+    "Baixo",
+    "Médio"
+  ]
+}
